@@ -1,0 +1,46 @@
+/* MiniGo — gizlilik & destek sayfaları. Uygulamanın marka paletiyle aynı. */
+:root{
+  --cream:#FAF8F2; --cream-alt:#F2EEE2; --card:#FFFFFF;
+  --deep:#0E3D38; --primary:#176B63; --accent:#FF7A59;
+  --text:#20302C; --muted:#66756F; --border:#EAE3D4;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--cream); color:var(--text);
+  font-family:"Atkinson Hyperlegible",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:17px; line-height:1.7;
+}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px 80px}
+header{padding:48px 0 8px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.brand img{width:52px;height:52px;border-radius:13px;display:block}
+.brand span{font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:24px;color:var(--deep)}
+nav{margin-top:28px;display:flex;gap:8px;flex-wrap:wrap}
+nav a{
+  font-size:14px;font-weight:700;text-decoration:none;color:var(--muted);
+  background:var(--cream-alt);padding:8px 14px;border-radius:999px;
+}
+nav a[aria-current="page"]{background:var(--primary);color:#fff}
+h1{font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:34px;line-height:1.25;color:var(--deep);margin:36px 0 6px}
+h2{font-family:Manrope,system-ui,sans-serif;font-weight:800;font-size:21px;color:var(--deep);margin:38px 0 10px}
+h3{font-family:Manrope,system-ui,sans-serif;font-weight:700;font-size:17px;color:var(--text);margin:24px 0 6px}
+.lede{font-size:19px;color:var(--muted);margin:0 0 8px}
+.updated{font-size:14px;color:var(--muted);margin:0 0 8px}
+.callout{background:var(--card);border-left:4px solid var(--primary);border-radius:12px;padding:18px 20px;margin:24px 0}
+.callout p{margin:0}
+.callout strong{color:var(--deep)}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:16px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--border);vertical-align:top}
+th{font-family:Manrope,sans-serif;font-weight:700;color:var(--deep);background:var(--cream-alt)}
+tr:last-child td{border-bottom:none}
+ul{padding-left:22px}
+li{margin:7px 0}
+a{color:var(--primary)}
+code{background:var(--cream-alt);padding:2px 6px;border-radius:6px;font-size:15px}
+footer{margin-top:64px;padding-top:24px;border-top:1px solid var(--border);font-size:14px;color:var(--muted)}
+footer a{color:var(--muted)}
+@media (max-width:520px){
+  body{font-size:16px} h1{font-size:28px} .lede{font-size:17px}
+  header{padding-top:32px} th,td{padding:10px 8px;font-size:15px}
+}
